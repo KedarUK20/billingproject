@@ -24,6 +24,7 @@ export class UserEntity extends BaseEntity {
     @Column({
         type: 'varchar', name: 'password', nullable: false
     })
+    @Exclude()
     password!: string;
 
     /*
